@@ -19,6 +19,7 @@ public class Main {
         System.out.println("Usted es premium?");
         esPremium=scanner.nextBoolean();
 
+
 boolean accesoExclusivo= (edad>=18)&&esPremium==true;
 boolean calificaPromocion= (saldoCuenta>1000)||(edad<25);
 boolean perfilIncompleto= (saldoCuenta==0)||!nombreUsuario.equals("invitado");
